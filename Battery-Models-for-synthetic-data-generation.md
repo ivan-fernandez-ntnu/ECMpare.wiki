@@ -33,11 +33,13 @@ Synthetic reference data
     options: dict,
 )
 </code></pre><h3>Purpose</h3><p>Create the PyBaMM electrochemical battery model used as the source of synthetic reference data.</p><p>The function:</p><ol><li><p>Selects the requested electrochemical model.</p></li><li><p>Retrieves the corresponding model options.</p></li><li><p>Constructs the PyBaMM model.</p></li><li><p>Prepares the associated parameter values.</p></li><li><p>Performs model-specific parameter checks.</p></li><li><p>Returns the model and parameter objects required by the simulation.</p></li></ol><h3>Inputs</h3>
-Parameter | Type | Description
--- | -- | --
-model_type | str | Electrochemical model to generate. The current implementation supports "MP-DFN" and "MSMR".
-param_set | str | Name of the parameter set associated with the selected PyBaMM model.
-options | dict or None | Dictionary containing the PyBaMM options associated with each supported model type. If None, the predefined options returned by get_default_options_for_fidelity() are used.
+## Inputs
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| `model_type` | `str` | Electrochemical model to generate. The current implementation supports `"MP-DFN"` and `"MSMR"`. |
+| `param_set` | `str` | Name of the parameter set associated with the selected PyBaMM model. |
+| `options` | `dict` or `None` | Dictionary containing the PyBaMM options associated with each supported model type. |
 
 <h3>Example</h3><pre><code class="language-python">model, params = generate_battery_model(
     model_type="MP-DFN",
