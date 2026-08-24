@@ -19,11 +19,11 @@ generate_battery_model()
     options: dict,
 )
 </code></pre><h2>Purpose</h2><p>Create the electrochemical battery model used to generate synthetic reference data.</p><p>The function selects the requested model implementation, applies the corresponding PyBaMM model options, loads or prepares the associated parameter values, and returns the objects required to construct a PyBaMM simulation.</p><h2>Inputs</h2>
-Parameter | Type | Description
--- | -- | --
-model_type | str | Model to generate. Currently supports "MP-DFN" and "MSMR".
-param_set | str | Name of the PyBaMM parameter set associated with the model.
-options | dict or None | Dictionary containing model-specific PyBaMM options, indexed by model_type.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| `model_type` | `str` | Model to generate. Currently supports `"MP-DFN"` and `"MSMR"`. |
+| `param_set` | `str` | Name of the PyBaMM parameter set associated with the model. |
+| `options` | `dict` or `None` | Dictionary containing model-specific PyBaMM options, indexed by `model_type`. |
 
 <p>For the current MSMR implementation, <code inline="">params</code> is set to <code inline="">None</code>.</p><h2>Use</h2><p>Typical usage:</p><pre><code class="language-python">model, params = generate_battery_model(
     model_type=model_type,
