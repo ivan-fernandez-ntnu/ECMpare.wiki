@@ -205,16 +205,16 @@ Commands should normally be executed from the **repository root**, since several
 
 ## Running the framework
 
-Run the main parameter-estimation comparison workflow with:
+Run the main parameter-estimation comparison workflow as a Python module:
 
 ```bash
-python src/main.py
+python -m src.main
 ```
 
 Synthetic reference datasets can be generated using the corresponding scripts under:
 
 ```text
-hack/model/
+python -m hack.model.measurement_generation_loop
 ```
 
 The execution settings, models, protocols, methods, study cases, and input/output paths are currently configured within the corresponding Python scripts.
