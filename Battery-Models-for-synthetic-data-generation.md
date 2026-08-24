@@ -1,5 +1,3 @@
-# Battery Models for Synthetic Data Generation
-
 Synthetic reference data are generated using electrochemical battery models implemented in **PyBaMM**.
 
 Model construction is centralized in:
