@@ -1,5 +1,3 @@
-Aquí tienes la página completa en **Markdown crudo**, basada en la implementación actual de `model_functions.py`. 
-
 ````markdown
 # Battery Models for Synthetic Data Generation
 
