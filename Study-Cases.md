@@ -1,4 +1,3 @@
-````markdown
 Study cases are used to introduce controlled deviations into the synthetic reference data before parameter estimation.
 
 Their implementation is located in:
