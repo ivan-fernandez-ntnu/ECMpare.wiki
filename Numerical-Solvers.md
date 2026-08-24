@@ -1,4 +1,3 @@
-````markdown
 Numerical solver configuration is centralized in:
 
 ```text
