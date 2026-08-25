@@ -21,4 +21,4 @@
 
 ### Developer Guide
 
-- [[How to Test a Data-Method-Model Combination in ECMpare]]
+- [[How to Test a Data‐Method‐Model Combination in ECMpare]]
