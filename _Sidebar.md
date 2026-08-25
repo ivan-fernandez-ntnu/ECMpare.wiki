@@ -6,7 +6,7 @@
 ### Synthetic Data Generation
 
 - [[Battery Models for synthetic data generation]]
-- [[Experimetal protocols]]
+- [[Experimental protocols]]
 - [[Numerical Solvers]]
 
 ### Comparison Framework
