@@ -12,7 +12,7 @@
 ### Comparison Framework
 
 - [[Study Cases]]
-- [[Data-to-Method Adapter]]
+- [[Data‐to‐Method Adapter]]
 - [[Paramater Estimation Methods]]
 - [[Method to Model]]
 - [[Equivalent Circuit Models]]
