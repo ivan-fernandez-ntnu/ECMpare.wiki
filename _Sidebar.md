@@ -13,7 +13,7 @@
 
 - [[Study Cases]]
 - [[Data‐to‐Method Adapter]]
-- [[Paramater Estimation Methods]]
+- [[Parameter Estimation Methods]]
 - [[Method to Model]]
 - [[Equivalent Circuit Models]]
 - [[Numerical Solvers]]
